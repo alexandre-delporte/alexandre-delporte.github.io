@@ -235,6 +235,11 @@ defaults:
       layout: talk
       author_profile: true
       share: true
+  # Hidden quiz page: keep it out of sitemap.xml
+  - scope:
+      path: "cadeau-k7p2x9q4"
+    values:
+      sitemap: false
 
 
 # Sass/SCSS
